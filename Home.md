@@ -1,3 +1,3 @@
 Welcome to the jsketcher wiki!
 
-![](img/mount-plate.png)
+![](/img/mount-plate.png)
