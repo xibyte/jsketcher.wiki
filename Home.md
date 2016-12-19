@@ -1,4 +1,4 @@
 Welcome to the jsketcher wiki!
 
-[[img/mount-plate.png]]
+[[img/3D Model.png]]
 [[img/2d-sketcher.png]]
