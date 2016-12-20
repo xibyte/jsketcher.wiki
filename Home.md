@@ -1,20 +1,20 @@
 # Video Tutorials
 * [Simple Solid / Introduction](https://youtu.be/Vk3TTp8hNxQ) 
-* [Extrude/Cut a Sketch]() 
-* [Revolve a Sketch]() 
-* [Changing History of Solid Modifications]() 
-* [Applying Constraints on Sketch]() 
-* [2D Sketch Dimension Parameters]() 
-* [Working with Basic Primitives (Line/Segment/Point/Circle) on Sketch]() 
-* [Working with an Arc on Sketch]() 
-* [Working with an Ellipse on Sketch]() 
-* [Working with an EllipticalArc on Sketch]() 
-* [Working with an BezierCurve on Sketch]() 
-* [Adding 2D Fillet]() 
-* [Construction Layer and its Application]()
-* [Adding Dimensions on Sketch]()
-* [Using Command/Terminal for drawing 2D primitives]() 
-* [Import an External STL]() 
+* [Extrude/Cut a Sketch]() TBD!
+* [Revolve a Sketch]() TBD!
+* [Changing History of Solid Modifications]() TBD!
+* [Applying Constraints on Sketch]() TBD!
+* [2D Sketch Dimension Parameters]() TBD!
+* [Working with Basic Primitives (Line/Segment/Point/Circle) on Sketch]() TBD!
+* [Working with an Arc on Sketch]() TBD!
+* [Working with an Ellipse on Sketch]() TBD!
+* [Working with an EllipticalArc on Sketch]() TBD!
+* [Working with an BezierCurve on Sketch]() TBD!
+* [Adding 2D Fillet]() TBD!
+* [Construction Layer and its Application]() TBD!
+* [Adding Dimensions on Sketch]() TBD!
+* [Using Command/Terminal for drawing 2D primitives]() TBD!
+* [Import an External STL]() TBD!
 
 # Using 2D Sketcher as a Separate Editor
 
