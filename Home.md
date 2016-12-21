@@ -1,6 +1,6 @@
 # Video Tutorials
 * [Simple Solid / Introduction](https://youtu.be/Vk3TTp8hNxQ) 
-* [Extrude/Cut a Sketch]() TBD!
+* [Extrude/Cut a Sketch](https://youtu.be/xIJq0mlMAnk) TBD!
 * [Revolve a Sketch]() TBD!
 * [Changing History of Solid Modifications]() TBD!
 * [Applying Constraints on Sketch]() TBD!
