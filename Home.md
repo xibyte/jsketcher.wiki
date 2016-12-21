@@ -10,6 +10,7 @@
 * [Working with an Ellipse on Sketch]() TBD!
 * [Working with an EllipticalArc on Sketch]() TBD!
 * [Working with an BezierCurve on Sketch]() TBD!
+* [Adding Rectangle on Sketch]() TBD!
 * [Adding 2D Fillet](https://youtu.be/sNToxSczUBM)
 * [Construction Layer and its Application]() TBD!
 * [Adding Dimensions on Sketch]() TBD!
