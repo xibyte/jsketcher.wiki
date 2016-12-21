@@ -2,7 +2,7 @@
 * [Simple Solid / Introduction](https://youtu.be/Vk3TTp8hNxQ) 
 * [Extrude/Cut a Sketch](https://youtu.be/xIJq0mlMAnk)
 * [Revolve a Sketch](https://youtu.be/1K1zqagsiK4)
-* [Changing History of Solid Modifications]() TBD!
+* [Changing History of Solid Modifications](https://youtu.be/_J56DOo84pY)
 * [Applying Constraints on Sketch]() TBD!
 * [2D Sketch Dimension Parameters]() TBD!
 * [Working with Basic Primitives (Line/Segment/Point/Circle) on Sketch]() TBD!
