@@ -17,6 +17,7 @@
 * [Import an External STL]() TBD!
 
 # Using 2D Sketcher as a Separate Editor
+[[Sketcher Mouse Interaction in Detail]]
 
 # 2D Drawing Command Help
 
